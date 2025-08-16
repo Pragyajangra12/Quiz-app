@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:quiz_app/files/subjects.dart';
 
 class StartingPage extends StatefulWidget {
   const StartingPage({super.key});
@@ -92,7 +93,9 @@ class _StartingPageState extends State<StartingPage> {
                       ),
                     ),
                       onPressed:
-                      (){}
+                      (){Navigator.push(
+                          context, MaterialPageRoute(builder: (context)=>SubjectPage()));
+                      }
                       , child: Text("Get Started",
                     style: GoogleFonts.montserrat(
                         fontSize: 20,
